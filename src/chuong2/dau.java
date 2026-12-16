@@ -1,4 +1,4 @@
-package chuong2;
+//package chuong2;
 
 /*public class sinhvien {
     // Thuoc tinh
@@ -119,20 +119,21 @@ public class bai3 {
     }
 }
 */
+package chuong2;
 import java.util.Scanner;
 
-public class Employee {
+public class dau {
     // Khai báo thuộc tính
     String hoTen;
     String cccd;
 
     //  Constructor ko tham số 
-    public Employee() {
+    public dau() {
         this.hoTen = "";
         this.cccd = "";
     }
     // Constructor có tham số
-    public Employee(String hoTen, String cccd) {
+    public dau(String hoTen, String cccd) {
         this.hoTen = hoTen;
         this.cccd = cccd;
     }
@@ -151,7 +152,7 @@ public class Employee {
     }
     // Hàm main để chạy kiểm tra chương trình
     public static void main(String[] args) {
-        Employee emp = new Employee();
+        dau emp = new dau();
         
         System.out.println(" NHAP THONG TIN NHAN VIEN ");
         emp.nhap();
