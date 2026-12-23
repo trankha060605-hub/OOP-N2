@@ -86,6 +86,10 @@ public class bai9 {
 
         System.out.println("thông tin sản phẩm");
         sp.xuat();
+        System.out.println("nhap thong tin");
+        sp.nhap();
+        sp.xuat();
+        
     }
 }
 

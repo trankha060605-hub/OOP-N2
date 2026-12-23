@@ -33,6 +33,8 @@ public class demo {
         //Thiet lap diem cho sinh vien
         d1.setDiem(11.5);
         System.out.println(d1.getDiem());
+
+        
         
     }
     

@@ -91,10 +91,10 @@ public class b10SinhVien {
         b10SinhVien sv2 = new b10SinhVien();
         sv2.setMaSinhVien("50......");
         sv2.setHoTen("siêu nhân gao");
-        sv2.setTuoi(15); // Tuoi < 18 -> se bao loi
-        sv2.setTuoi(19); // Hop le
-        sv2.setDiemTrungBinh(11.0); // Diem > 10 -> se bao loi
-        sv2.setDiemTrungBinh(7.2); // Hop le
+        sv2.setTuoi(15); 
+        sv2.setTuoi(19);
+        sv2.setDiemTrungBinh(11.0); 
+        sv2.setDiemTrungBinh(7.2); 
         sv2.hienThiThongTin();
     }
 }

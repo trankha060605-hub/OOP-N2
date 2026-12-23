@@ -8,24 +8,23 @@ public class b8SanPham {
     private double donGia;
     private double giamGia;
 
-    // Cac ham tao / Constructor
+    
     public b8SanPham() {
     }
 
-    // Ham tao 3 tham so (co giam gia)
+   
     public b8SanPham(String tenSp, double donGia, double giamGia) {
         this.tenSp = tenSp;
         this.donGia = donGia;
         this.giamGia = giamGia;
     }
 
-    // Ham tao 2 tham so (khong giam gia -> goi lai ham tao 3 tham so voi giamGia =
-    // 0)
+   
     public b8SanPham(String tenSp, double donGia) {
         this(tenSp, donGia, 0);
     }
 
-    // B3: Getter / Setter
+    
     public String getTenSp() {
         return tenSp;
     }
@@ -81,5 +80,9 @@ public class b8SanPham {
         sp1.xuat();
         System.out.println("\n san pham khong co giam gia");
         sp2.xuat();
+        System.out.println("\nNHAP THONG TIN SAN PHAM ");
+        sp1.nhap();
+        sp1.xuat();
+        
     }
 }
