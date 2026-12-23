@@ -2,7 +2,7 @@ package chuong2;
 
 import java.util.Scanner;
 
-public class SanPham11 {
+public class sanPham11 {
     
     private String maSanPham;
     private String tenSanPham;
@@ -10,10 +10,10 @@ public class SanPham11 {
     private int soLuongTonKho;
 
     
-    public SanPham11() {
+    public sanPham11() {
     }
 
-    public SanPham11(String maSanPham, String tenSanPham, double donGia, int soLuongTonKho) {
+    public sanPham11(String maSanPham, String tenSanPham, double donGia, int soLuongTonKho) {
         this.maSanPham = maSanPham;
         this.tenSanPham = tenSanPham;
         setDonGia(donGia);
@@ -89,7 +89,7 @@ public class SanPham11 {
     }
     
     public static void main(String[] args) {
-        SanPham11 sp1 = new SanPham11("SP01", "ban phim co", 1200000, 10);
+        sanPham11 sp1 = new sanPham11("SP01", "ban phim co", 1200000, 10);
         sp1.hienThiThongTin();
         System.out.println("thu kiem tra dieu kien");
         sp1.setDonGia(-50000);
